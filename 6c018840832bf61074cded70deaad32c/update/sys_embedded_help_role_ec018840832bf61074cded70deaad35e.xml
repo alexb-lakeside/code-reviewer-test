@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1880686_asset_1.user" name="x_1880686_asset_1.user">60018840832bf61074cded70deaad357</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 16:45:19</sys_created_on>
+        <sys_id>ec018840832bf61074cded70deaad35e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>60018840832bf61074cded70deaad357</sys_name>
+        <sys_package display_value="Asset Optimization" source="x_1880686_asset_1">6c018840832bf61074cded70deaad32c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Asset Optimization">6c018840832bf61074cded70deaad32c</sys_scope>
+        <sys_update_name>sys_embedded_help_role_ec018840832bf61074cded70deaad35e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 16:45:19</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
